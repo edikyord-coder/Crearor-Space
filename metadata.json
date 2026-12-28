@@ -1,0 +1,6 @@
+{
+  "name": "CreatorSpace",
+  "description": "A global creative and developer platform to build, learn, share, and collaborate across code, design, music, and digital art.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
